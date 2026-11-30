@@ -21,30 +21,30 @@ const AnfitriaoAlertaPage = () => {
           </p>
         </div>
         
-        {/* Toggle Buttons */}
+        {/* Abas: no celular sem ícones, para as três caberem na largura da tela */}
         <div className="flex w-full gap-1 rounded-full bg-muted p-1 sm:w-fit">
           <Button
             variant={activeTab === 'app' ? 'default' : 'ghost'}
             onClick={() => setActiveTab('app')}
-            className="flex flex-1 items-center gap-2 sm:flex-none"
+            className="flex min-w-0 flex-1 items-center gap-1.5 px-2 sm:flex-none sm:gap-2 sm:px-4"
           >
-            <BellRing className="h-4 w-4" />
+            <BellRing className="h-4 w-4 max-sm:hidden" />
             <span className="hidden sm:inline">Avisos </span>no app
           </Button>
           <Button
             variant={activeTab === 'whatsapp' ? 'default' : 'ghost'}
             onClick={() => setActiveTab('whatsapp')}
-            className="flex flex-1 items-center gap-2 sm:flex-none"
+            className="flex min-w-0 flex-1 items-center gap-1.5 px-2 sm:flex-none sm:gap-2 sm:px-4"
           >
-            <MessageCircle className="h-4 w-4" />
+            <MessageCircle className="h-4 w-4 max-sm:hidden" />
             <span className="hidden sm:inline">Avisos por </span>WhatsApp
           </Button>
           <Button
             variant={activeTab === 'email' ? 'default' : 'ghost'}
             onClick={() => setActiveTab('email')}
-            className="flex flex-1 items-center gap-2 sm:flex-none"
+            className="flex min-w-0 flex-1 items-center gap-1.5 px-2 sm:flex-none sm:gap-2 sm:px-4"
           >
-            <Mail className="h-4 w-4" />
+            <Mail className="h-4 w-4 max-sm:hidden" />
             <span className="hidden sm:inline">Avisos por </span>E-mail
           </Button>
         </div>
