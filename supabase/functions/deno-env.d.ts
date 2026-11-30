@@ -31,3 +31,19 @@ declare const Deno: {
   env: { get(key: string): string | undefined };
   test(name: string, fn: () => void | Promise<void>): void;
 };
+
+declare module 'npm:web-push@3.6.7' {
+  interface PushSubscription {
+    endpoint: string;
+    keys: { p256dh: string; auth: string };
+  }
+  const webpush: {
+    setVapidDetails(subject: string, publicKey: string, privateKey: string): void;
+    sendNotification(
+      subscription: PushSubscription,
+      payload?: string,
+      options?: { TTL?: number; urgency?: 'very-low' | 'low' | 'normal' | 'high' },
+    ): Promise<unknown>;
+  };
+  export default webpush;
+}

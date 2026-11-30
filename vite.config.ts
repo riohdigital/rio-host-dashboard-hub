@@ -42,6 +42,8 @@ export default defineConfig(({ mode }) => ({
         // O pacote principal passa de 2 MB
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         cleanupOutdatedCaches: true,
+        // Avisos no app: recebe o push e abre a tela certa ao tocar
+        importScripts: ['push-sw.js'],
         navigateFallback: '/index.html',
         navigateFallbackDenylist: [/^\/api\//, /supabase\.co/, /n8n/],
         runtimeCaching: [

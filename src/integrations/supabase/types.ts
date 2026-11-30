@@ -1380,6 +1380,96 @@ export type Database = {
           },
         ]
       }
+      push_enviados: {
+        Row: {
+          aparelhos: number
+          chave: string
+          corpo: string | null
+          enviado_em: string
+          id: string
+          tipo: string
+          titulo: string
+          url: string | null
+          user_id: string
+        }
+        Insert: {
+          aparelhos?: number
+          chave: string
+          corpo?: string | null
+          enviado_em?: string
+          id?: string
+          tipo: string
+          titulo: string
+          url?: string | null
+          user_id: string
+        }
+        Update: {
+          aparelhos?: number
+          chave?: string
+          corpo?: string | null
+          enviado_em?: string
+          id?: string
+          tipo?: string
+          titulo?: string
+          url?: string | null
+          user_id?: string
+        }
+        Relationships: []
+      }
+      push_inscricoes: {
+        Row: {
+          aparelho: string | null
+          auth: string
+          criado_em: string
+          endpoint: string
+          falhas: number
+          id: string
+          p256dh: string
+          ultimo_envio_em: string | null
+          user_id: string
+        }
+        Insert: {
+          aparelho?: string | null
+          auth: string
+          criado_em?: string
+          endpoint: string
+          falhas?: number
+          id?: string
+          p256dh: string
+          ultimo_envio_em?: string | null
+          user_id: string
+        }
+        Update: {
+          aparelho?: string | null
+          auth?: string
+          criado_em?: string
+          endpoint?: string
+          falhas?: number
+          id?: string
+          p256dh?: string
+          ultimo_envio_em?: string | null
+          user_id?: string
+        }
+        Relationships: []
+      }
+      push_preferencias: {
+        Row: {
+          atualizado_em: string
+          preferencias: Json
+          user_id: string
+        }
+        Insert: {
+          atualizado_em?: string
+          preferencias?: Json
+          user_id: string
+        }
+        Update: {
+          atualizado_em?: string
+          preferencias?: Json
+          user_id?: string
+        }
+        Relationships: []
+      }
       receipt_issuer_settings: {
         Row: {
           address: string | null

@@ -39,3 +39,6 @@ verify_jwt = false
 
 [functions.import-platform-statement]
 verify_jwt = false
+
+[functions.enviar-avisos]
+verify_jwt = false
