@@ -99,7 +99,7 @@ const AvisosNoApp = () => {
   };
 
   return (
-    <div className="space-y-6">
+    <div className="min-w-0 space-y-6 [overflow-wrap:anywhere]">
       {/* Este aparelho */}
       <Card>
         <CardHeader>
@@ -143,7 +143,7 @@ const AvisosNoApp = () => {
           )}
 
           {estado === 'ativado' && (
-            <div className="flex flex-col gap-2 sm:flex-row">
+            <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
               <Button
                 disabled={ocupado}
                 onClick={() => executar(enviarTeste, 'Aviso de teste enviado')}
@@ -168,7 +168,7 @@ const AvisosNoApp = () => {
               <ul className="space-y-1">
                 {aparelhos.map((a) => (
                   <li key={a.id} className="flex items-center justify-between gap-2 text-sm">
-                    <span>
+                    <span className="min-w-0">
                       {a.aparelho || 'Aparelho'}
                       <span className="text-muted-foreground"> · desde {dataCurta(a.criado_em)}</span>
                     </span>
@@ -192,7 +192,7 @@ const AvisosNoApp = () => {
           <CardContent className="divide-y">
             {grupo.tipos.map((t) => (
               <label key={t.tipo} className="flex cursor-pointer items-center justify-between gap-4 py-3">
-                <span>
+                <span className="min-w-0">
                   <span className="block font-medium">{t.titulo}</span>
                   <span className="block text-sm text-muted-foreground">{t.descricao}</span>
                 </span>
