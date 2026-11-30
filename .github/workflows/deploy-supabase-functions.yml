@@ -82,3 +82,12 @@ jobs:
             --project-ref "$PROJECT_REF" \
             --no-verify-jwt \
             --yes
+
+      # Avisos no app (Web Push). O cron chama com o segredo do Vault; o app,
+      # com o login de quem pediu. A função confere os dois por conta própria.
+      - name: Publicar enviar-avisos
+        run: |
+          supabase functions deploy enviar-avisos \
+            --project-ref "$PROJECT_REF" \
+            --no-verify-jwt \
+            --yes
